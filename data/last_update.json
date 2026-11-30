@@ -1,8 +1,8 @@
 {
   "client": "Dynamica Retail",
   "start_date": "2026-11-01",
-  "end_date": "2026-11-28",
-  "updated_at": "2026-11-29T03:15:30+01:00",
+  "end_date": "2026-11-29",
+  "updated_at": "2026-11-30T03:15:27+01:00",
   "status": "partial",
   "sources": {
     "google_ads": "ok",
@@ -13,6 +13,6 @@
   },
   "crm_source": "excel",
   "crm_file": "LEAD_QUESTO_MESE_PULITE.xlsx",
-  "crm_email_received_at": "2026-11-29T02:01:04+00:00",
+  "crm_email_received_at": "2026-11-30T02:01:22+00:00",
   "error": "Meta Ads non aggiornato. Microsoft Ads non aggiornato."
 }
