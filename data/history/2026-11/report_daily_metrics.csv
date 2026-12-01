@@ -1,0 +1,604 @@
+﻿date,source,excel_row,spend_rollup_excel_row,campaign_id,campaign_name,spend,leads,monthly_lead_target,lead_allocation_method
+2026-11-01,planning,,,,TOT Area Clienti,,,453.48837209302326,
+2026-11-01,planning,,,,TOT DEM,,,1095.7602339181287,
+2026-11-01,planning,,,,TOT Lead Veloce,,,1552.508352008352,
+2026-11-01,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,11.679789,,,
+2026-11-01,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,56.866974,,,
+2026-11-01,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,17.21,,,
+2026-11-01,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,330.811881,,,
+2026-11-01,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,57.020894,,,
+2026-11-01,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,317.65,,,
+2026-11-01,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],12.18,,,
+2026-11-01,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],12.25,,,
+2026-11-01,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,12.51,,,
+2026-11-01,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,32.19,,,
+2026-11-01,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,227.96,,,
+2026-11-01,crm,12,,,DYN_VELOCE New Creative Apr26,,24,,crm_mapping
+2026-11-01,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,4,,crm_mapping
+2026-11-01,crm,15,,,DYN_PUL NEW Meta,,1,,crm_mapping
+2026-11-01,crm,18,,,DEM DYNAMICS ADVICE ME,,1,,crm_mapping
+2026-11-01,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,9,,crm_mapping
+2026-11-01,crm_area_clienti,,,,AREA CLIENTI,,10,,area_clienti_total
+2026-11-02,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,0.21,,,
+2026-11-02,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,41.181983,,,
+2026-11-02,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,447.734511,,,
+2026-11-02,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,35.55,,,
+2026-11-02,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,776.975012,,,
+2026-11-02,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,41.036836,,,
+2026-11-02,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,407.02,,,
+2026-11-02,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],15.35,,,
+2026-11-02,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],15.54,,,
+2026-11-02,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,33.14,,,
+2026-11-02,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,41.47,,,
+2026-11-02,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,234.71,,,
+2026-11-02,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-02,crm,12,,,DYN_VELOCE New Creative Apr26,,27,,crm_mapping
+2026-11-02,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-02,crm,15,,,DYN_PUL NEW Meta,,2,,crm_mapping
+2026-11-02,crm,18,,,DEM DYNAMICS ADVICE ME,,5,,crm_mapping
+2026-11-02,crm,19,,,DEM DIGITOO,,4,,crm_mapping
+2026-11-02,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,22,,crm_mapping
+2026-11-02,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-02,crm_area_clienti,,,,AREA CLIENTI,,16,,area_clienti_total
+2026-11-03,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,58.00514,,,
+2026-11-03,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,442.203665,,,
+2026-11-03,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,35.43125,,,
+2026-11-03,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,768.499044,,,
+2026-11-03,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,43.784425,,,
+2026-11-03,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,469.96,,,
+2026-11-03,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],11.92,,,
+2026-11-03,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],19.17,,,
+2026-11-03,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,43.48,,,
+2026-11-03,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,41.26,,,
+2026-11-03,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,192.64,,,
+2026-11-03,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,9.41,,,
+2026-11-03,crm,11,,,DYN_PUL Leads-Pmax,,3,,crm_mapping
+2026-11-03,crm,12,,,DYN_VELOCE New Creative Apr26,,24,,crm_mapping
+2026-11-03,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-03,crm,15,,,DYN_PUL NEW Meta,,4,,crm_mapping
+2026-11-03,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-03,crm,18,,,DEM DYNAMICS ADVICE ME,,8,,crm_mapping
+2026-11-03,crm,19,,,DEM DIGITOO,,1,,crm_mapping
+2026-11-03,crm,20,,,DEM TIG,,1,,crm_mapping
+2026-11-03,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-03,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,21,,crm_mapping
+2026-11-03,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-03,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-04,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,24.27,,,
+2026-11-04,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,62.002145,,,
+2026-11-04,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,525.129763,,,
+2026-11-04,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.66574,,,
+2026-11-04,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,758.749554,,,
+2026-11-04,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,43.13,,,
+2026-11-04,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,453.61,,,
+2026-11-04,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],13.09,,,
+2026-11-04,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],17.48,,,
+2026-11-04,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,33.56,,,
+2026-11-04,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,35.98,,,
+2026-11-04,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,212.48,,,
+2026-11-04,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,40.62,,,
+2026-11-04,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-04,crm,12,,,DYN_VELOCE New Creative Apr26,,19,,crm_mapping
+2026-11-04,crm,15,,,DYN_PUL NEW Meta,,3,,crm_mapping
+2026-11-04,crm,16,,,DYN_Landing_Whatsapp,,2,,crm_mapping
+2026-11-04,crm,18,,,DEM DYNAMICS ADVICE ME,,3,,crm_mapping
+2026-11-04,crm,20,,,DEM TIG,,40,,crm_mapping
+2026-11-04,crm,6,,,DYN_VELOCE Cessione del Quinto,,4,,crm_mapping
+2026-11-04,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,19,,crm_mapping
+2026-11-04,crm_area_clienti,,,,AREA CLIENTI,,9,,area_clienti_total
+2026-11-05,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,10.12,,,
+2026-11-05,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,23.508423,,,
+2026-11-05,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,536.195897,,,
+2026-11-05,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.417478,,,
+2026-11-05,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,725.287395,,,
+2026-11-05,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,46.56021,,,
+2026-11-05,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,481.33,,,
+2026-11-05,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],14.61,,,
+2026-11-05,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],14.16,,,
+2026-11-05,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,30.79,,,
+2026-11-05,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,35.74,,,
+2026-11-05,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,210.15,,,
+2026-11-05,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,0.05,,,
+2026-11-05,crm,10,,,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,,1,,crm_mapping
+2026-11-05,crm,12,,,DYN_VELOCE New Creative Apr26,,27,,crm_mapping
+2026-11-05,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-05,crm,15,,,DYN_PUL NEW Meta,,3,,crm_mapping
+2026-11-05,crm,18,,,DEM DYNAMICS ADVICE ME,,5,,crm_mapping
+2026-11-05,crm,20,,,DEM TIG,,41,,crm_mapping
+2026-11-05,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,19,,crm_mapping
+2026-11-05,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,2,,crm_mapping
+2026-11-05,crm_area_clienti,,,,AREA CLIENTI,,11,,area_clienti_total
+2026-11-06,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,32.16318,,,
+2026-11-06,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,531.358048,,,
+2026-11-06,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.529818,,,
+2026-11-06,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,650.684532,,,
+2026-11-06,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,36.601902,,,
+2026-11-06,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,440.48,,,
+2026-11-06,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],8.44,,,
+2026-11-06,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],12.08,,,
+2026-11-06,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,25.61,,,
+2026-11-06,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,28.35,,,
+2026-11-06,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,191.52,,,
+2026-11-06,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,0.06,,,
+2026-11-06,crm,11,,,DYN_PUL Leads-Pmax,,3,,crm_mapping
+2026-11-06,crm,12,,,DYN_VELOCE New Creative Apr26,,20,,crm_mapping
+2026-11-06,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-06,crm,15,,,DYN_PUL NEW Meta,,2,,crm_mapping
+2026-11-06,crm,18,,,DEM DYNAMICS ADVICE ME,,3,,crm_mapping
+2026-11-06,crm,20,,,DEM TIG,,7,,crm_mapping
+2026-11-06,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,17,,crm_mapping
+2026-11-06,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-06,crm_area_clienti,,,,AREA CLIENTI,,7,,area_clienti_total
+2026-11-07,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,23.441483,,,
+2026-11-07,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,39.04651,,,
+2026-11-07,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,545.024606,,,
+2026-11-07,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,38.95,,,
+2026-11-07,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,477.677138,,,
+2026-11-07,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,32.14,,,
+2026-11-07,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,354.92,,,
+2026-11-07,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],18.32,,,
+2026-11-07,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],15.86,,,
+2026-11-07,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,19.92,,,
+2026-11-07,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,17.59,,,
+2026-11-07,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,212.07,,,
+2026-11-07,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,197.84,,,
+2026-11-07,crm,12,,,DYN_VELOCE New Creative Apr26,,19,,crm_mapping
+2026-11-07,crm,15,,,DYN_PUL NEW Meta,,2,,crm_mapping
+2026-11-07,crm,18,,,DEM DYNAMICS ADVICE ME,,1,,crm_mapping
+2026-11-07,crm,20,,,DEM TIG,,3,,crm_mapping
+2026-11-07,crm,6,,,DYN_VELOCE Cessione del Quinto,,3,,crm_mapping
+2026-11-07,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,14,,crm_mapping
+2026-11-07,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,3,,crm_mapping
+2026-11-07,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-08,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,67.56,,,
+2026-11-08,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,24.068286,,,
+2026-11-08,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,529.191365,,,
+2026-11-08,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,41.160526,,,
+2026-11-08,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,364.728453,,,
+2026-11-08,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,31.223259,,,
+2026-11-08,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,543.51,,,
+2026-11-08,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],14.0,,,
+2026-11-08,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],16.63,,,
+2026-11-08,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,39.85,,,
+2026-11-08,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,44.76,,,
+2026-11-08,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,218.63,,,
+2026-11-08,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,136.16,,,
+2026-11-08,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-08,crm,12,,,DYN_VELOCE New Creative Apr26,,19,,crm_mapping
+2026-11-08,crm,15,,,DYN_PUL NEW Meta,,5,,crm_mapping
+2026-11-08,crm,20,,,DEM TIG,,2,,crm_mapping
+2026-11-08,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,4,,crm_mapping
+2026-11-08,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,2,,crm_mapping
+2026-11-09,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,33.54672,,,
+2026-11-09,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,528.338736,,,
+2026-11-09,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,35.154853,,,
+2026-11-09,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,935.392638,,,
+2026-11-09,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,44.06,,,
+2026-11-09,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,500.51,,,
+2026-11-09,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],16.36,,,
+2026-11-09,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],17.27,,,
+2026-11-09,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,36.24,,,
+2026-11-09,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,48.15,,,
+2026-11-09,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,269.78,,,
+2026-11-09,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,76.31,,,
+2026-11-09,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-09,crm,12,,,DYN_VELOCE New Creative Apr26,,14,,crm_mapping
+2026-11-09,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,2,,crm_mapping
+2026-11-09,crm,15,,,DYN_PUL NEW Meta,,7,,crm_mapping
+2026-11-09,crm,16,,,DYN_Landing_Whatsapp,,2,,crm_mapping
+2026-11-09,crm,18,,,DEM DYNAMICS ADVICE ME,,15,,crm_mapping
+2026-11-09,crm,20,,,DEM TIG,,5,,crm_mapping
+2026-11-09,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,32,,crm_mapping
+2026-11-09,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-09,crm_area_clienti,,,,AREA CLIENTI,,14,,area_clienti_total
+2026-11-10,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,35.898762,,,
+2026-11-10,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,526.154983,,,
+2026-11-10,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,30.747896,,,
+2026-11-10,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,823.548578,,,
+2026-11-10,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,39.19193,,,
+2026-11-10,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,497.07,,,
+2026-11-10,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],13.47,,,
+2026-11-10,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],16.08,,,
+2026-11-10,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,39.94,,,
+2026-11-10,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,39.17,,,
+2026-11-10,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,233.44,,,
+2026-11-10,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,101.02,,,
+2026-11-10,crm,12,,,DYN_VELOCE New Creative Apr26,,23,,crm_mapping
+2026-11-10,crm,15,,,DYN_PUL NEW Meta,,4,,crm_mapping
+2026-11-10,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-10,crm,18,,,DEM DYNAMICS ADVICE ME,,10,,crm_mapping
+2026-11-10,crm,20,,,DEM TIG,,31,,crm_mapping
+2026-11-10,crm,6,,,DYN_VELOCE Cessione del Quinto,,5,,crm_mapping
+2026-11-10,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,23,,crm_mapping
+2026-11-10,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-10,crm_area_clienti,,,,AREA CLIENTI,,11,,area_clienti_total
+2026-11-11,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,19.31659,,,
+2026-11-11,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,30.189216,,,
+2026-11-11,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,543.917639,,,
+2026-11-11,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.564916,,,
+2026-11-11,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,814.452742,,,
+2026-11-11,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,44.07,,,
+2026-11-11,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,452.71,,,
+2026-11-11,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],13.15,,,
+2026-11-11,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],15.82,,,
+2026-11-11,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,34.16,,,
+2026-11-11,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,35.64,,,
+2026-11-11,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,301.14,,,
+2026-11-11,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,82.48,,,
+2026-11-11,crm,12,,,DYN_VELOCE New Creative Apr26,,14,,crm_mapping
+2026-11-11,crm,18,,,DEM DYNAMICS ADVICE ME,,4,,crm_mapping
+2026-11-11,crm,20,,,DEM TIG,,29,,crm_mapping
+2026-11-11,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-11,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,24,,crm_mapping
+2026-11-11,crm_area_clienti,,,,AREA CLIENTI,,5,,area_clienti_total
+2026-11-12,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,30.678416,,,
+2026-11-12,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,430.744516,,,
+2026-11-12,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,41.289037,,,
+2026-11-12,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,577.528818,,,
+2026-11-12,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,31.859831,,,
+2026-11-12,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,409.44,,,
+2026-11-12,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],12.19,,,
+2026-11-12,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],16.1,,,
+2026-11-12,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,30.92,,,
+2026-11-12,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,30.72,,,
+2026-11-12,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,245.38,,,
+2026-11-12,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,76.44,,,
+2026-11-12,crm,12,,,DYN_VELOCE New Creative Apr26,,21,,crm_mapping
+2026-11-12,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-12,crm,18,,,DEM DYNAMICS ADVICE ME,,11,,crm_mapping
+2026-11-12,crm,19,,,DEM DIGITOO,,12,,crm_mapping
+2026-11-12,crm,20,,,DEM TIG,,30,,crm_mapping
+2026-11-12,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,17,,crm_mapping
+2026-11-12,crm_area_clienti,,,,AREA CLIENTI,,22,,area_clienti_total
+2026-11-13,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,60.17,,,
+2026-11-13,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,29.315335,,,
+2026-11-13,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,470.31422,,,
+2026-11-13,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.399528,,,
+2026-11-13,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,579.140303,,,
+2026-11-13,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,31.35,,,
+2026-11-13,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,401.44,,,
+2026-11-13,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],12.55,,,
+2026-11-13,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],15.71,,,
+2026-11-13,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,29.69,,,
+2026-11-13,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,24.32,,,
+2026-11-13,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,257.78,,,
+2026-11-13,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,62.4,,,
+2026-11-13,crm,12,,,DYN_VELOCE New Creative Apr26,,14,,crm_mapping
+2026-11-13,crm,18,,,DEM DYNAMICS ADVICE ME,,68,,crm_mapping
+2026-11-13,crm,19,,,DEM DIGITOO,,5,,crm_mapping
+2026-11-13,crm,20,,,DEM TIG,,82,,crm_mapping
+2026-11-13,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,12,,crm_mapping
+2026-11-13,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-14,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,30.57,,,
+2026-11-14,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,32.847895,,,
+2026-11-14,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,451.352908,,,
+2026-11-14,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,38.998214,,,
+2026-11-14,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,483.682569,,,
+2026-11-14,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,37.800835,,,
+2026-11-14,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,302.54,,,
+2026-11-14,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],12.6,,,
+2026-11-14,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],17.45,,,
+2026-11-14,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,23.68,,,
+2026-11-14,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,11.73,,,
+2026-11-14,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,223.81,,,
+2026-11-14,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,49.19,,,
+2026-11-14,crm,12,,,DYN_VELOCE New Creative Apr26,,16,,crm_mapping
+2026-11-14,crm,18,,,DEM DYNAMICS ADVICE ME,,14,,crm_mapping
+2026-11-14,crm,19,,,DEM DIGITOO,,1,,crm_mapping
+2026-11-14,crm,20,,,DEM TIG,,6,,crm_mapping
+2026-11-14,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,11,,crm_mapping
+2026-11-14,crm_area_clienti,,,,AREA CLIENTI,,5,,area_clienti_total
+2026-11-15,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,30.276981,,,
+2026-11-15,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,474.843217,,,
+2026-11-15,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.43,,,
+2026-11-15,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,320.794059,,,
+2026-11-15,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,31.793284,,,
+2026-11-15,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,481.29,,,
+2026-11-15,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],17.3,,,
+2026-11-15,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],17.25,,,
+2026-11-15,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,42.24,,,
+2026-11-15,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,45.32,,,
+2026-11-15,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,300.47,,,
+2026-11-15,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,27.18,,,
+2026-11-15,crm,12,,,DYN_VELOCE New Creative Apr26,,15,,crm_mapping
+2026-11-15,crm,13,,,[BMK 2025] LeadGen CQD PEN [Ecuador],,1,,crm_mapping
+2026-11-15,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-15,crm,16,,,DYN_Landing_Whatsapp,,3,,crm_mapping
+2026-11-15,crm,18,,,DEM DYNAMICS ADVICE ME,,1,,crm_mapping
+2026-11-15,crm,19,,,DEM DIGITOO,,2,,crm_mapping
+2026-11-15,crm,20,,,DEM TIG,,4,,crm_mapping
+2026-11-15,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-15,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,10,,crm_mapping
+2026-11-15,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-16,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,11.81,,,
+2026-11-16,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,30.823291,,,
+2026-11-16,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,400.831849,,,
+2026-11-16,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,37.673592,,,
+2026-11-16,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,593.558573,,,
+2026-11-16,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,35.601758,,,
+2026-11-16,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,463.15,,,
+2026-11-16,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],14.07,,,
+2026-11-16,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],19.45,,,
+2026-11-16,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,40.19,,,
+2026-11-16,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,44.63,,,
+2026-11-16,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,280.04,,,
+2026-11-16,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,56.66,,,
+2026-11-16,crm,12,,,DYN_VELOCE New Creative Apr26,,11,,crm_mapping
+2026-11-16,crm,18,,,DEM DYNAMICS ADVICE ME,,42,,crm_mapping
+2026-11-16,crm,19,,,DEM DIGITOO,,10,,crm_mapping
+2026-11-16,crm,20,,,DEM TIG,,70,,crm_mapping
+2026-11-16,crm,6,,,DYN_VELOCE Cessione del Quinto,,5,,crm_mapping
+2026-11-16,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,14,,crm_mapping
+2026-11-16,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-17,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,35.720374,,,
+2026-11-17,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,414.222719,,,
+2026-11-17,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.955708,,,
+2026-11-17,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,519.247274,,,
+2026-11-17,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,36.818755,,,
+2026-11-17,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,426.42,,,
+2026-11-17,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],13.77,,,
+2026-11-17,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],13.43,,,
+2026-11-17,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,32.45,,,
+2026-11-17,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,40.99,,,
+2026-11-17,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,221.96,,,
+2026-11-17,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,66.65,,,
+2026-11-17,crm,12,,,DYN_VELOCE New Creative Apr26,,18,,crm_mapping
+2026-11-17,crm,18,,,DEM DYNAMICS ADVICE ME,,12,,crm_mapping
+2026-11-17,crm,19,,,DEM DIGITOO,,4,,crm_mapping
+2026-11-17,crm,20,,,DEM TIG,,4,,crm_mapping
+2026-11-17,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-17,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,18,,crm_mapping
+2026-11-17,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-17,crm_area_clienti,,,,AREA CLIENTI,,14,,area_clienti_total
+2026-11-18,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,8.86,,,
+2026-11-18,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,35.827319,,,
+2026-11-18,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,377.640036,,,
+2026-11-18,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,29.7,,,
+2026-11-18,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,334.118563,,,
+2026-11-18,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,33.33,,,
+2026-11-18,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,376.78,,,
+2026-11-18,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],8.86,,,
+2026-11-18,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],16.64,,,
+2026-11-18,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,32.69,,,
+2026-11-18,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,36.09,,,
+2026-11-18,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,161.54,,,
+2026-11-18,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,68.73,,,
+2026-11-18,crm,11,,,DYN_PUL Leads-Pmax,,7,,crm_mapping
+2026-11-18,crm,12,,,DYN_VELOCE New Creative Apr26,,17,,crm_mapping
+2026-11-18,crm,15,,,DYN_PUL NEW Meta,,14,,crm_mapping
+2026-11-18,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-18,crm,18,,,DEM DYNAMICS ADVICE ME,,9,,crm_mapping
+2026-11-18,crm,20,,,DEM TIG,,4,,crm_mapping
+2026-11-18,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-18,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,9,,crm_mapping
+2026-11-18,crm_area_clienti,,,,AREA CLIENTI,,18,,area_clienti_total
+2026-11-19,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,31.645528,,,
+2026-11-19,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,74.523473,,,
+2026-11-19,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,343.777722,,,
+2026-11-19,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,38.995277,,,
+2026-11-19,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,272.547658,,,
+2026-11-19,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,60.20795,,,
+2026-11-19,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,418.89,,,
+2026-11-19,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],8.55,,,
+2026-11-19,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],13.18,,,
+2026-11-19,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,113.11,,,
+2026-11-19,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,45.35,,,
+2026-11-19,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,194.14,,,
+2026-11-19,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,76.7,,,
+2026-11-19,crm,10,,,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,,1,,crm_mapping
+2026-11-19,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-19,crm,12,,,DYN_VELOCE New Creative Apr26,,13,,crm_mapping
+2026-11-19,crm,15,,,DYN_PUL NEW Meta,,4,,crm_mapping
+2026-11-19,crm,18,,,DEM DYNAMICS ADVICE ME,,11,,crm_mapping
+2026-11-19,crm,19,,,DEM DIGITOO,,15,,crm_mapping
+2026-11-19,crm,20,,,DEM TIG,,2,,crm_mapping
+2026-11-19,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,12,,crm_mapping
+2026-11-19,crm_area_clienti,,,,AREA CLIENTI,,9,,area_clienti_total
+2026-11-20,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,58.25871,,,
+2026-11-20,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,39.514754,,,
+2026-11-20,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,339.117598,,,
+2026-11-20,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,35.837345,,,
+2026-11-20,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,244.05004,,,
+2026-11-20,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,38.250415,,,
+2026-11-20,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,404.19,,,
+2026-11-20,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],11.94,,,
+2026-11-20,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],15.54,,,
+2026-11-20,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,90.58,,,
+2026-11-20,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,31.9,,,
+2026-11-20,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,172.56,,,
+2026-11-20,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,71.24,,,
+2026-11-20,crm,12,,,DYN_VELOCE New Creative Apr26,,12,,crm_mapping
+2026-11-20,crm,15,,,DYN_PUL NEW Meta,,8,,crm_mapping
+2026-11-20,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-20,crm,18,,,DEM DYNAMICS ADVICE ME,,14,,crm_mapping
+2026-11-20,crm,19,,,DEM DIGITOO,,2,,crm_mapping
+2026-11-20,crm,20,,,DEM TIG,,4,,crm_mapping
+2026-11-20,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-20,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,4,,crm_mapping
+2026-11-20,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-20,crm_area_clienti,,,,AREA CLIENTI,,15,,area_clienti_total
+2026-11-21,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,36.546127,,,
+2026-11-21,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,305.625323,,,
+2026-11-21,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,37.67,,,
+2026-11-21,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,126.824531,,,
+2026-11-21,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,38.05,,,
+2026-11-21,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,369.24,,,
+2026-11-21,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],8.11,,,
+2026-11-21,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],14.12,,,
+2026-11-21,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,59.28,,,
+2026-11-21,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,23.17,,,
+2026-11-21,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,168.82,,,
+2026-11-21,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,60.74,,,
+2026-11-21,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-21,crm,12,,,DYN_VELOCE New Creative Apr26,,8,,crm_mapping
+2026-11-21,crm,13,,,[BMK 2025] LeadGen CQD PEN [Ecuador],,1,,crm_mapping
+2026-11-21,crm,15,,,DYN_PUL NEW Meta,,5,,crm_mapping
+2026-11-21,crm,18,,,DEM DYNAMICS ADVICE ME,,1,,crm_mapping
+2026-11-21,crm,19,,,DEM DIGITOO,,1,,crm_mapping
+2026-11-21,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-21,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,3,,crm_mapping
+2026-11-21,crm_area_clienti,,,,AREA CLIENTI,,4,,area_clienti_total
+2026-11-22,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,40.916204,,,
+2026-11-22,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,342.348224,,,
+2026-11-22,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,33.584718,,,
+2026-11-22,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,226.691323,,,
+2026-11-22,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,38.586289,,,
+2026-11-22,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,478.79,,,
+2026-11-22,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],12.42,,,
+2026-11-22,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],16.74,,,
+2026-11-22,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,79.7,,,
+2026-11-22,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,40.66,,,
+2026-11-22,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,188.46,,,
+2026-11-22,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,59.93,,,
+2026-11-22,crm,12,,,DYN_VELOCE New Creative Apr26,,20,,crm_mapping
+2026-11-22,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-22,crm,15,,,DYN_PUL NEW Meta,,2,,crm_mapping
+2026-11-22,crm,18,,,DEM DYNAMICS ADVICE ME,,1,,crm_mapping
+2026-11-22,crm,19,,,DEM DIGITOO,,1,,crm_mapping
+2026-11-22,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-22,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,10,,crm_mapping
+2026-11-22,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-22,crm_area_clienti,,,,AREA CLIENTI,,15,,area_clienti_total
+2026-11-23,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,33.146267,,,
+2026-11-23,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,320.449614,,,
+2026-11-23,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,32.625421,,,
+2026-11-23,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,316.132424,,,
+2026-11-23,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,34.520685,,,
+2026-11-23,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,408.84,,,
+2026-11-23,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],11.09,,,
+2026-11-23,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],13.29,,,
+2026-11-23,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,38.08,,,
+2026-11-23,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,31.74,,,
+2026-11-23,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,185.85,,,
+2026-11-23,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,55.32,,,
+2026-11-23,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-23,crm,12,,,DYN_VELOCE New Creative Apr26,,14,,crm_mapping
+2026-11-23,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,3,,crm_mapping
+2026-11-23,crm,15,,,DYN_PUL NEW Meta,,3,,crm_mapping
+2026-11-23,crm,18,,,DEM DYNAMICS ADVICE ME,,28,,crm_mapping
+2026-11-23,crm,19,,,DEM DIGITOO,,10,,crm_mapping
+2026-11-23,crm,20,,,DEM TIG,,2,,crm_mapping
+2026-11-23,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-23,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,9,,crm_mapping
+2026-11-23,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-24,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,34.999569,,,
+2026-11-24,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,347.118844,,,
+2026-11-24,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,36.997531,,,
+2026-11-24,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,402.440338,,,
+2026-11-24,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,36.19,,,
+2026-11-24,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,376.16,,,
+2026-11-24,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],8.19,,,
+2026-11-24,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],17.34,,,
+2026-11-24,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,29.84,,,
+2026-11-24,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,24.57,,,
+2026-11-24,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,162.01,,,
+2026-11-24,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,41.41,,,
+2026-11-24,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-24,crm,12,,,DYN_VELOCE New Creative Apr26,,10,,crm_mapping
+2026-11-24,crm,15,,,DYN_PUL NEW Meta,,2,,crm_mapping
+2026-11-24,crm,18,,,DEM DYNAMICS ADVICE ME,,27,,crm_mapping
+2026-11-24,crm,19,,,DEM DIGITOO,,3,,crm_mapping
+2026-11-24,crm,20,,,DEM TIG,,3,,crm_mapping
+2026-11-24,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-24,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,12,,crm_mapping
+2026-11-24,crm_area_clienti,,,,AREA CLIENTI,,8,,area_clienti_total
+2026-11-25,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,16.5,,,
+2026-11-25,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,25.673178,,,
+2026-11-25,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,314.504476,,,
+2026-11-25,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,35.38,,,
+2026-11-25,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,373.654488,,,
+2026-11-25,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,21.888807,,,
+2026-11-25,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,371.91,,,
+2026-11-25,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],10.78,,,
+2026-11-25,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],13.64,,,
+2026-11-25,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,34.79,,,
+2026-11-25,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,23.06,,,
+2026-11-25,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,127.86,,,
+2026-11-25,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,93.58,,,
+2026-11-25,crm,10,,,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,,1,,crm_mapping
+2026-11-25,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-25,crm,12,,,DYN_VELOCE New Creative Apr26,,10,,crm_mapping
+2026-11-25,crm,15,,,DYN_PUL NEW Meta,,1,,crm_mapping
+2026-11-25,crm,18,,,DEM DYNAMICS ADVICE ME,,31,,crm_mapping
+2026-11-25,crm,19,,,DEM DIGITOO,,8,,crm_mapping
+2026-11-25,crm,20,,,DEM TIG,,2,,crm_mapping
+2026-11-25,crm,6,,,DYN_VELOCE Cessione del Quinto,,1,,crm_mapping
+2026-11-25,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,10,,crm_mapping
+2026-11-25,crm_area_clienti,,,,AREA CLIENTI,,6,,area_clienti_total
+2026-11-26,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,18.39,,,
+2026-11-26,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,30.524204,,,
+2026-11-26,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,330.526297,,,
+2026-11-26,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,37.229867,,,
+2026-11-26,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,245.584729,,,
+2026-11-26,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,21.74855,,,
+2026-11-26,meta_ads,12,12,6944411197975,DYN_VELOCE New Creative Apr26,323.78,,,
+2026-11-26,meta_ads,13,13,52553120790579,DYN_VELOCE LeadGen CQD PEN [Ecuador],11.54,,,
+2026-11-26,meta_ads,14,14,6634088776775,DYN_VELOCE LeadGen CQD PEN [Tunisia],12.84,,,
+2026-11-26,meta_ads,15,15,6901683340975,DYN_PUL NEW Meta,28.99,,,
+2026-11-26,meta_ads,16,16,52533122877779,DYN_WA_Landing_WatsApp,16.81,,,
+2026-11-26,meta_ads,4,4,6905931065575,DYN_AREACL 2.0 - PURCHASE,100.32,,,
+2026-11-26,microsoft_ads,6,6,533498925,DYN_VELOCE Cessione del Quinto,122.47,,,
+2026-11-26,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-26,crm,12,,,DYN_VELOCE New Creative Apr26,,9,,crm_mapping
+2026-11-26,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,1,,crm_mapping
+2026-11-26,crm,15,,,DYN_PUL NEW Meta,,1,,crm_mapping
+2026-11-26,crm,18,,,DEM DYNAMICS ADVICE ME,,26,,crm_mapping
+2026-11-26,crm,19,,,DEM DIGITOO,,9,,crm_mapping
+2026-11-26,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-26,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,7,,crm_mapping
+2026-11-26,crm_area_clienti,,,,AREA CLIENTI,,5,,area_clienti_total
+2026-11-27,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,11.368048,,,
+2026-11-27,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,33.01828,,,
+2026-11-27,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,302.583358,,,
+2026-11-27,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,37.07507,,,
+2026-11-27,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,219.669527,,,
+2026-11-27,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,23.539209,,,
+2026-11-27,crm,12,,,DYN_VELOCE New Creative Apr26,,10,,crm_mapping
+2026-11-27,crm,13,,,[BMK 2025] LeadGen CQD PEN [Ecuador],,1,,crm_mapping
+2026-11-27,crm,15,,,DYN_PUL NEW Meta,,4,,crm_mapping
+2026-11-27,crm,18,,,DEM DYNAMICS ADVICE ME,,7,,crm_mapping
+2026-11-27,crm,19,,,DEM DIGITOO,,8,,crm_mapping
+2026-11-27,crm,6,,,DYN_VELOCE Cessione del Quinto,,3,,crm_mapping
+2026-11-27,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,12,,crm_mapping
+2026-11-27,crm_area_clienti,,,,AREA CLIENTI,,7,,area_clienti_total
+2026-11-28,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,24.931961,,,
+2026-11-28,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,156.974237,,,
+2026-11-28,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,18.52,,,
+2026-11-28,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,179.718064,,,
+2026-11-28,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,23.527678,,,
+2026-11-28,crm,11,,,DYN_PUL Leads-Pmax,,1,,crm_mapping
+2026-11-28,crm,12,,,DYN_VELOCE New Creative Apr26,,13,,crm_mapping
+2026-11-28,crm,15,,,DYN_PUL NEW Meta,,1,,crm_mapping
+2026-11-28,crm,16,,,DYN_Landing_Whatsapp,,1,,crm_mapping
+2026-11-28,crm,18,,,DEM DYNAMICS ADVICE ME,,2,,crm_mapping
+2026-11-28,crm,19,,,DEM DIGITOO,,10,,crm_mapping
+2026-11-28,crm,20,,,DEM TIG,,1,,crm_mapping
+2026-11-28,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,8,,crm_mapping
+2026-11-28,crm_area_clienti,,,,AREA CLIENTI,,9,,area_clienti_total
+2026-11-29,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,29.529296,,,
+2026-11-29,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,90.895506,,,
+2026-11-29,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,9.24,,,
+2026-11-29,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,88.99839,,,
+2026-11-29,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,22.265114,,,
+2026-11-29,crm,11,,,DYN_PUL Leads-Pmax,,3,,crm_mapping
+2026-11-29,crm,12,,,DYN_VELOCE New Creative Apr26,,17,,crm_mapping
+2026-11-29,crm,15,,,DYN_PUL NEW Meta,,4,,crm_mapping
+2026-11-29,crm,19,,,DEM DIGITOO,,11,,crm_mapping
+2026-11-29,crm,20,,,DEM TIG,,1,,crm_mapping
+2026-11-29,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,2,,crm_mapping
+2026-11-29,crm,9,,,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,,1,,crm_mapping
+2026-11-29,crm_area_clienti,,,,AREA CLIENTI,,4,,area_clienti_total
+2026-11-30,google_ads,10,10,23993437149,DYN_VELOCE CQ Pensionati ESTERO - Paesi Prioritari QUINTO DIGITALE,13.462872,,,
+2026-11-30,google_ads,11,11,21905808840,DYN_PUL Leads-Pmax,29.435266,,,
+2026-11-30,google_ads,2,2,23993507424,DYN_AREACL CQ e CQP | Calcola Preventivo - QUINTO DIGITALE,447.307556,,,
+2026-11-30,google_ads,3,3,23998450448,DYN_AREACL Delega di Pagamento - QUINTO DIGITALE,11.354089,,,
+2026-11-30,google_ads,7,7,23990314506,DYN_VELOCE Cessione del Quinto AIMAX,155.12925,,,
+2026-11-30,google_ads,9,9,24398369465,DYN_PUL NEW Prestiti Pensionati QUINTO DIGITALE,19.205603,,,
+2026-11-30,crm,12,,,DYN_VELOCE New Creative Apr26,,16,,crm_mapping
+2026-11-30,crm,14,,,[BMK 2025] LeadGen CQD PEN [Tunisia],,2,,crm_mapping
+2026-11-30,crm,15,,,DYN_PUL NEW Meta,,1,,crm_mapping
+2026-11-30,crm,18,,,DEM DYNAMICS ADVICE ME,,2,,crm_mapping
+2026-11-30,crm,19,,,DEM DIGITOO,,11,,crm_mapping
+2026-11-30,crm,6,,,DYN_VELOCE Cessione del Quinto,,2,,crm_mapping
+2026-11-30,crm,7,,,DYN_VELOCE Cessione del Quinto AIMAX,,10,,crm_mapping
+2026-11-30,crm_area_clienti,,,,AREA CLIENTI,,5,,area_clienti_total
