@@ -1,8 +1,8 @@
 {
   "client": "Dynamica Retail",
   "start_date": "2026-12-01",
-  "end_date": "2026-12-16",
-  "updated_at": "2026-12-17T03:30:36+01:00",
+  "end_date": "2026-12-17",
+  "updated_at": "2026-12-18T03:30:34+01:00",
   "status": "partial",
   "sources": {
     "google_ads": "ok",
