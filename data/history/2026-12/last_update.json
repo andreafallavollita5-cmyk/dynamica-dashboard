@@ -1,0 +1,18 @@
+{
+  "client": "Dynamica Retail",
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "updated_at": "2027-01-01T03:30:28+01:00",
+  "status": "partial",
+  "sources": {
+    "google_ads": "ok",
+    "meta_ads": "error",
+    "microsoft_ads": "error",
+    "crm": "stale",
+    "outlook": "stale"
+  },
+  "crm_source": "excel",
+  "crm_file": "LEAD_QUESTO_MESE_PULITE.xlsx",
+  "crm_email_received_at": "2026-12-01T02:01:20+00:00",
+  "error": "Meta Ads non aggiornato. Microsoft Ads non aggiornato. Outlook CRM non aggiornato; ultimo export valido mantenuto."
+}
